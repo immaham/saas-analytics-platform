@@ -33,3 +33,8 @@ postgres_data/
 
 # Misc
 *.tsbuildinfo
+
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
